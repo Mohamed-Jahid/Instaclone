@@ -1,0 +1,41 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id":101,
+        "username": "john_doe",
+        "profile_pic": "https://cdn.vectorstock.com/i/500p/08/65/gray-female-head-placeholder-vector-23190865.jpg"
+      },
+      "image": "https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-beach-free-image-after-sunset-sky-free-photo.jpeg?w=2210&quality=70",
+      "caption": "A beautiful sunset at the beach 🌅",
+      "likes": 128,
+      "comments": [
+        {
+         
+          "user": "jane_smith",
+          "comment": "Wow, amazing shot!"
+        },
+        {
+      
+          "user": "marky_mark",
+          "comment": "Where is this?"
+        }
+      ],
+      "timestamp": "2025-11-03T14:22:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "username": "sarah_lee",
+        "profile_pic": "https://cdn2.iconfinder.com/data/icons/business-and-finance-related-hand-gestures/256/face_female_blank_user_avatar_mannequin-512.png"
+      },
+      "image": "https://images.stockcake.com/public/4/7/e/47e030a1-44a2-4f0e-bb3c-a99f7dda6a62_large/coding-coffee-session-stockcake.jpg",
+      "caption": "Coffee + coding ☕💻 #coding #coffee #morning",
+      "likes": 245,
+      "comments": [],
+      "timestamp": "2025-11-02T10:05:00Z"
+    }
+  ]
+}
+
